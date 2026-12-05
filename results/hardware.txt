@@ -1,0 +1,20 @@
+date: 2026-12-05 14:40:57
+machine: arm64
+os: macOS-15.2-arm64-arm-64bit-Mach-O
+cpu: Apple M4
+logical_cpus: 10
+memory_bytes: 17179869184
+python: 3.14.3
+packages: {'matplotlib': '3.11.2', 'scipy': '1.18.1', 'streamlit': '1.68.0', 'plotly': '7.2.0', 'pandas': '3.1.2'}
+power: Now drawing from 'Battery Power' |  -InternalBattery-0 (id=21233763)	58%; discharging; 5:14 remaining present: true
+
+date: 2026-12-05 15:09:50
+machine: arm64
+os: macOS-15.2-arm64-arm-64bit-Mach-O
+cpu: Apple M4
+logical_cpus: 10
+memory_bytes: 17179869184
+python: 3.14.3
+packages: {'matplotlib': '3.11.2', 'scipy': '1.18.1', 'streamlit': '1.68.0', 'plotly': '7.2.0', 'pandas': '3.1.2'}
+power: Now drawing from 'Battery Power' |  -InternalBattery-0 (id=21233763)	46%; discharging; 2:44 remaining present: true
+

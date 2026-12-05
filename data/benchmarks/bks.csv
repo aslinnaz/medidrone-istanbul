@@ -1,0 +1,5 @@
+instance,n_customers,K,capacity,bks,verified_how
+A-n32-k5,31,5,100,784,recomputed from A-n32-k5.sol with nint distances (784) + Sinno et al. 2023 Table I
+A-n45-k6,44,6,100,944,recomputed from A-n45-k6.sol with nint distances (944) + Sinno et al. 2023 Table I
+A-n60-k9,59,9,100,1354,Sinno et al. 2023 Table I (no .sol file available offline; file COMMENT 1408 is outdated)
+A-n80-k10,79,10,100,1763,Sinno et al. 2023 Table I (no .sol file available offline; file COMMENT 1764 is outdated)

@@ -1,0 +1,14 @@
+metric,sizes,values,empirical_slope,predicted_slope
+split_classic,25 50 100 200,1.78e-05 3.26e-05 6.33e-05 0.000134,0.969,1.0
+split_bounded_strict,25 50 100 200,5.36e-05 0.000137 0.000427 0.00149,1.603,2.0
+split_bounded_penalty,25 50 100 200,9.41e-05 0.000264 0.000905 0.00326,1.712,2.0
+ga_generation,25 50 100 200,0.00454 0.0129 0.0439 0.159,1.714,2.0
+mga_generation,25 50 100 200,0.00977 0.0341 0.0893 0.324,1.655,2.0
+ts_iteration,25 50 100 200,0.0004 0.00173 0.00726 0.0299,2.075,2.0
+delta_per_move,25 50 100 200,4.22e-07 4.28e-07 4.36e-07 4.49e-07,0.03,0.0
+full_per_move,25 50 100 200,5.91e-06 1.11e-05 2.1e-05 3.99e-05,0.919,1.0
+neighbourhood_size,25 50 100 200,815 3.81e+03 1.6e+04 6.52e+04,2.104,2.0
+speedup_full_over_delta_n25,25,14.0,,
+speedup_full_over_delta_n50,50,26.0,,
+speedup_full_over_delta_n100,100,48.2,,
+speedup_full_over_delta_n200,200,88.9,,

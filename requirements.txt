@@ -1,0 +1,8 @@
+# Versions tested on Python 3.14.3 (macOS, Apple M4).
+# The algorithms (instance.py, utils.py, clarke_wright.py, exact_solver.py,
+# genetic_algorithm.py, tabu_search.py) use only the Python standard library.
+matplotlib>=3.8      # report figures (analysis.py)        tested: 3.11.2
+scipy>=1.11          # Mann-Whitney U test (analysis.py)  tested: 1.18.1
+streamlit>=1.40      # demo app (app.py)                  tested: 1.68.0
+plotly>=5.20         # interactive charts in the app      tested: 7.2.0
+pandas>=2.0          # tables in the app                  tested: 3.1.2

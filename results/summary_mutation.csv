@@ -1,0 +1,4 @@
+instance,algorithm,variant,runs,feasible_runs,feasibility_rate,best,mean,median,std,worst,reference,reference_type,best_gap_pct,mean_gap_pct,mean_time_s,mean_iterations,routes_of_best,K,bks_hits
+A-n45-k6,GA,insertion,10,10,1.0,987.0,1014.4,1013.5,20.09,1043.0,944.0,BKS,4.555,7.458,10.0,861.8,6,6,0
+A-n45-k6,GA,inversion,10,10,1.0,989.0,1037.7,1013.0,61.321,1174.0,944.0,BKS,4.767,9.926,10.0,852.5,6,6,0
+A-n45-k6,GA,swap,10,10,1.0,975.0,1011.7,1004.5,26.06,1058.0,944.0,BKS,3.284,7.172,10.0,884.9,6,6,0

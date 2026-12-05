@@ -1,0 +1,16 @@
+instance,comparison,test,n_a,n_b,median_a,median_b,U,p_value,cliffs_delta,effect,p_holm,significant_holm,interpretation
+A-n32-k5,GA vs TS,"Mann-Whitney U = Wilcoxon rank-sum, two-sided, normal approx. with tie correction",10,10,839.0,784.0,100.0,0.000102,1.0,large,0.00123,True,TS gives lower costs (large effect)
+A-n32-k5,MGA vs TS,"Mann-Whitney U = Wilcoxon rank-sum, two-sided, normal approx. with tie correction",10,10,827.0,784.0,78.5,0.016,0.57,large,0.0319,True,TS gives lower costs (large effect)
+A-n32-k5,GA vs MGA,"Mann-Whitney U = Wilcoxon rank-sum, two-sided, normal approx. with tie correction",10,10,839.0,827.0,100.0,8.74e-05,1.0,large,0.00114,True,MGA gives lower costs (large effect)
+A-n45-k6,GA vs TS,"Mann-Whitney U = Wilcoxon rank-sum, two-sided, normal approx. with tie correction",10,10,1004.5,944.0,100.0,0.000131,1.0,large,0.00123,True,TS gives lower costs (large effect)
+A-n45-k6,MGA vs TS,"Mann-Whitney U = Wilcoxon rank-sum, two-sided, normal approx. with tie correction",10,10,1028.0,944.0,100.0,0.000131,1.0,large,0.00123,True,TS gives lower costs (large effect)
+A-n45-k6,GA vs MGA,"Mann-Whitney U = Wilcoxon rank-sum, two-sided, normal approx. with tie correction",10,10,1004.5,1028.0,31.5,0.173,-0.37,medium,0.173,False,no significant difference after Holm correction
+A-n60-k9,GA vs TS,"Mann-Whitney U = Wilcoxon rank-sum, two-sided, normal approx. with tie correction",10,10,1408.0,1365.0,100.0,0.000109,1.0,large,0.00123,True,TS gives lower costs (large effect)
+A-n60-k9,MGA vs TS,"Mann-Whitney U = Wilcoxon rank-sum, two-sided, normal approx. with tie correction",10,10,1406.0,1365.0,100.0,0.000158,1.0,large,0.00123,True,TS gives lower costs (large effect)
+A-n60-k9,GA vs MGA,"Mann-Whitney U = Wilcoxon rank-sum, two-sided, normal approx. with tie correction",10,10,1408.0,1406.0,89.0,0.00175,0.78,large,0.00551,True,MGA gives lower costs (large effect)
+A-n80-k10,GA vs TS,"Mann-Whitney U = Wilcoxon rank-sum, two-sided, normal approx. with tie correction",10,10,1840.0,1804.0,100.0,0.000107,1.0,large,0.00123,True,TS gives lower costs (large effect)
+A-n80-k10,MGA vs TS,"Mann-Whitney U = Wilcoxon rank-sum, two-sided, normal approx. with tie correction",10,10,1837.0,1804.0,100.0,0.000143,1.0,large,0.00123,True,TS gives lower costs (large effect)
+A-n80-k10,GA vs MGA,"Mann-Whitney U = Wilcoxon rank-sum, two-sided, normal approx. with tie correction",10,10,1840.0,1837.0,98.0,0.000157,0.96,large,0.00123,True,MGA gives lower costs (large effect)
+medidrone,GA vs TS,"Mann-Whitney U = Wilcoxon rank-sum, two-sided, normal approx. with tie correction",10,10,17846.309,17611.84,100.0,4.17e-05,1.0,large,0.000626,True,TS gives lower costs (large effect)
+medidrone,MGA vs TS,"Mann-Whitney U = Wilcoxon rank-sum, two-sided, normal approx. with tie correction",10,10,17838.411,17611.84,100.0,4.17e-05,1.0,large,0.000626,True,TS gives lower costs (large effect)
+medidrone,GA vs MGA,"Mann-Whitney U = Wilcoxon rank-sum, two-sided, normal approx. with tie correction",10,10,17846.309,17838.411,91.0,0.00138,0.82,large,0.00551,True,MGA gives lower costs (large effect)

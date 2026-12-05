@@ -1,0 +1,30 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Internal working documents
+report/
+STATUS.md
+DEMO_GUIDE.md
+
+# Archived experiments
+results/archive_30s/
+
+# Temporary files
+*.zip
+*.tmpresults/smoke/
