@@ -1,0 +1,3 @@
+setting,algorithm,seed,objective_in_own_setting,euclidean_distance,objective_with_P150,crossing_edges,crossing_routes,vehicles_used,K,mean_utilization,max_load,min_load
+P = 0,TS,11461,14936.66,14936.66,17636.66,18,9,17,17,0.904,99,52
+P = 150,TS,11461,17636.66,14936.66,17636.66,18,9,17,17,0.904,99,52

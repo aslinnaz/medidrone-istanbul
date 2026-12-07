@@ -1,0 +1,16 @@
+instance,comparison,n_a,n_b,median_a,median_b,U,p_value,cliffs_delta,effect,p_holm,significant_holm,interpretation
+A-n32-k5,GA vs TS,2,2,842.0,820.5,4.0,0.221,-1.0,large,1.0,False,no significant difference after Holm correction
+A-n32-k5,MGA vs TS,2,2,829.0,820.5,4.0,0.221,-1.0,large,1.0,False,no significant difference after Holm correction
+A-n32-k5,GA vs MGA,2,2,842.0,829.0,4.0,0.194,-1.0,large,1.0,False,no significant difference after Holm correction
+A-n45-k6,GA vs TS,2,2,1249.0,966.5,4.0,0.333,-1.0,large,1.0,False,no significant difference after Holm correction
+A-n45-k6,MGA vs TS,2,2,1148.5,966.5,4.0,0.333,-1.0,large,1.0,False,no significant difference after Holm correction
+A-n45-k6,GA vs MGA,2,2,1249.0,1148.5,2.0,1.0,0.0,negligible,1.0,False,no significant difference after Holm correction
+A-n60-k9,GA vs TS,2,2,1408.0,1398.0,4.0,0.194,-1.0,large,1.0,False,no significant difference after Holm correction
+A-n60-k9,MGA vs TS,2,2,1406.0,1398.0,4.0,0.221,-1.0,large,1.0,False,no significant difference after Holm correction
+A-n60-k9,GA vs MGA,2,2,1408.0,1406.0,3.0,0.617,-0.5,large,1.0,False,no significant difference after Holm correction
+A-n80-k10,GA vs TS,2,2,1840.0,1829.5,4.0,0.221,-1.0,large,1.0,False,no significant difference after Holm correction
+A-n80-k10,MGA vs TS,2,2,1838.0,1829.5,4.0,0.221,-1.0,large,1.0,False,no significant difference after Holm correction
+A-n80-k10,GA vs MGA,2,2,1840.0,1838.0,4.0,0.194,-1.0,large,1.0,False,no significant difference after Holm correction
+medidrone,GA vs TS,2,2,17846.309,17636.66,4.0,0.194,-1.0,large,1.0,False,no significant difference after Holm correction
+medidrone,MGA vs TS,2,2,17838.411,17636.66,4.0,0.194,-1.0,large,1.0,False,no significant difference after Holm correction
+medidrone,GA vs MGA,2,2,17846.309,17838.411,4.0,0.194,-1.0,large,1.0,False,no significant difference after Holm correction

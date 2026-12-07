@@ -1,0 +1,14 @@
+{
+ "GA": {
+  "pop_size": 50,
+  "crossover_rate": 0.9,
+  "mutation_rate": 0.2,
+  "elite_count": 2,
+  "mutation": "swap",
+  "init_sweep_fraction": 0.5
+ },
+ "TS": {
+  "tenure": 10
+ },
+ "chosen_by": "lowest mean cost on A-n32-k5, tuning seeds 90001-90005, 15 s"
+}

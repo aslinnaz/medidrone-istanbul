@@ -1,0 +1,13 @@
+instance,algorithm,variant,runs,feasible_runs,feasibility_rate,best,mean,median,std,worst,reference,reference_type,best_gap_pct,mean_gap_pct,mean_time_s,mean_iterations,routes_of_best,K,optimum_hits
+tiny-n7,CW,default,1,1,1.0,3909.863,3909.863,3909.863,0.0,3909.863,3909.862935,exact optimum,0.0,0.0,0.0,0,3,4,1
+tiny-n7,GA,default,2,2,1.0,3909.863,3909.863,3909.863,0.0,3909.863,3909.862935,exact optimum,0.0,0.0,0.2,342,3,4,2
+tiny-n7,MGA,default,2,2,1.0,3909.863,3909.863,3909.863,0.0,3909.863,3909.862935,exact optimum,0.0,0.0,0.2,165.5,3,4,2
+tiny-n7,TS,default,2,2,1.0,3909.863,3909.863,3909.863,0.0,3909.863,3909.862935,exact optimum,0.0,0.0,0.0,6,3,4,2
+tiny-n8,CW,default,1,1,1.0,4744.732,4744.732,4744.732,0.0,4744.732,4656.442729,exact optimum,1.896,1.896,0.0,0,4,4,0
+tiny-n8,GA,default,2,2,1.0,4656.443,4656.443,4656.443,0.0,4656.443,4656.442729,exact optimum,0.0,0.0,0.2,295.5,3,4,2
+tiny-n8,MGA,default,2,2,1.0,4656.443,4656.443,4656.443,0.0,4656.443,4656.442729,exact optimum,0.0,0.0,0.2,145,3,4,2
+tiny-n8,TS,default,2,2,1.0,4737.248,4737.248,4737.248,0.0,4737.248,4656.442729,exact optimum,1.735,1.735,0.0,5,3,4,0
+tiny-n9,CW,default,1,1,1.0,4039.99,4039.99,4039.99,0.0,4039.99,4039.989876,exact optimum,0.0,0.0,0.0,0,3,4,1
+tiny-n9,GA,default,2,2,1.0,4039.99,4039.99,4039.99,0.0,4039.99,4039.989876,exact optimum,0.0,0.0,0.2,234,3,4,2
+tiny-n9,MGA,default,2,2,1.0,4039.99,4039.99,4039.99,0.0,4039.99,4039.989876,exact optimum,0.0,0.0,0.2,115.5,3,4,2
+tiny-n9,TS,default,2,2,1.0,4039.99,4039.99,4039.99,0.0,4039.99,4039.989876,exact optimum,0.0,0.0,0.001,8,3,4,2

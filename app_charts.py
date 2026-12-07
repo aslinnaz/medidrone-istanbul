@@ -1,6 +1,6 @@
 """
 app_charts.py - Plotly figure builders for the Streamlit app (app.py).
-
+All coordinates are the SYNTHETIC 1000 x 1000 grid of the assignment, not real geography.
 """
 
 import math

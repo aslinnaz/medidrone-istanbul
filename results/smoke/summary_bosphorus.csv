@@ -1,0 +1,5 @@
+instance,algorithm,variant,runs,feasible_runs,feasibility_rate,best,mean,median,std,worst,reference,reference_type,best_gap_pct,mean_gap_pct,mean_time_s,mean_iterations,routes_of_best,K
+medidrone-p0,CW,default,1,1,1.0,15146.309,15146.309,15146.309,0.0,15146.309,,none (best observed only),,,0.002,0,17,17
+medidrone-p0,GA,default,2,2,1.0,15146.309,15146.309,15146.309,0.0,15146.309,,none (best observed only),,,3.0,64,17,17
+medidrone-p0,MGA,default,2,2,1.0,15138.411,15138.411,15138.411,0.0,15138.411,,none (best observed only),,,3.002,30.5,17,17
+medidrone-p0,TS,default,2,2,1.0,14936.66,14936.66,14936.66,0.0,14936.66,,none (best observed only),,,3.003,404,17,17
